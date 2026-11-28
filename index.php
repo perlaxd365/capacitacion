@@ -837,7 +837,7 @@ include 'template/header.php';
                                 <hr>
 
                                 <p class="text-muted mb-1">
-                                    <strong>📅 Fecha:</strong> Sábado 21 de noviembre
+                                    <strong>📅 Fecha:</strong> Sábado 28 de noviembre
                                 </p>
 
                                 <p class="text-muted mb-1">
