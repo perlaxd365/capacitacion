@@ -455,15 +455,15 @@ include 'template/header.php';
                         <div class="coverflow-track">
 
                             <div class="coverflow-slide">
-                                <img src="img/morfofuncional.png" alt="Curso Morfofuncional / Anatomía I">
+                                <img src="img/morfofuncional.jpeg" alt="Curso Morfofuncional / Anatomía I">
                             </div>
 
                             <div class="coverflow-slide">
-                                <img src="img/preparatoria.png" alt="Preparatoria para Medicina">
+                                <img src="img/preparatoria.jpeg" alt="Preparatoria para Medicina">
                             </div>
 
                             <div class="coverflow-slide">
-                                <img src="img/ecografia_gineco.png" alt="Curso de Ecografía Gineco-Obstétrica Básica">
+                                <img src="img/ecografia_gineco.jpeg" alt="Curso de Ecografía Gineco-Obstétrica Básica">
                             </div>
 
                             <div class="coverflow-slide">
@@ -504,7 +504,7 @@ include 'template/header.php';
                         style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/morfofuncional.png" class="card-img-top" alt="Curso Morfofuncional / Anatomía I">
+                            <img src="img/morfofuncional.jpeg" class="card-img-top" alt="Curso Morfofuncional / Anatomía I">
                             <div class="card-img-overlay-custom"></div>
 
                             <span style="
@@ -621,7 +621,7 @@ include 'template/header.php';
                         style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/preparatoria.png" class="card-img-top" alt="Preparatoria para Medicina">
+                            <img src="img/preparatoria.jpeg" class="card-img-top" alt="Preparatoria para Medicina">
                             <div class="card-img-overlay-custom"></div>
 
                             <span style="
@@ -733,7 +733,7 @@ include 'template/header.php';
                         style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/ecografia_gineco.png" class="card-img-top" alt="Curso de Ecografía Gineco-Obstétrica Básica">
+                            <img src="img/ecografia_gineco.jpeg" class="card-img-top" alt="Curso de Ecografía Gineco-Obstétrica Básica">
                             <div class="card-img-overlay-custom"></div>
 
                             <span style="
