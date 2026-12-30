@@ -42,6 +42,54 @@ function bahia_api_get(string $path, array $params = []): array
     return $data;
 }
 
+function bahia_api_post(string $path, array $payload = []): array
+{
+    global $apiBase, $apiToken;
+
+    $ch = curl_init($apiBase . '/' . ltrim($path, '/'));
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 20,
+        CURLOPT_POST => true,
+        CURLOPT_POSTFIELDS => json_encode($payload),
+        CURLOPT_HTTPHEADER => ['Accept: application/json', 'Content-Type: application/json', 'X-Panel-Token: ' . $apiToken],
+    ]);
+    $raw = curl_exec($ch);
+    $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+
+    $data = is_string($raw) ? json_decode($raw, true) : null;
+    if (!is_array($data)) {
+        return ['ok' => false, 'error' => 'Respuesta inválida del servidor (HTTP ' . $code . ')'];
+    }
+    if ($code >= 400 || empty($data['ok'])) {
+        return ['ok' => false, 'error' => $data['error'] ?? ('Error HTTP ' . $code)];
+    }
+
+    return $data;
+}
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST' && ($_POST['accion'] ?? '') === 'handoff') {
+    $toggleId = (int) ($_POST['id'] ?? 0);
+    $toHandoff = ((string) ($_POST['handoff'] ?? '0')) === '1';
+    $result = bahia_api_post('conversations/' . $toggleId . '/handoff', ['handoff' => $toHandoff]);
+
+    if (!empty($result['ok'])) {
+        flash('success', 'Actualizado', $toHandoff
+            ? 'Conversación pasada a asesor humano. El bot no responderá hasta que la reactives.'
+            : 'Bot reactivado para esta conversación.');
+    } else {
+        flash('error', 'No se pudo actualizar', (string) ($result['error'] ?? 'Intenta nuevamente.'));
+    }
+
+    $back = array_filter([
+        'id' => $toggleId,
+        'q' => trim((string) ($_POST['q'] ?? '')),
+        'estado' => (string) ($_POST['estado'] ?? ''),
+    ], fn ($v) => $v !== '' && $v !== null);
+    redirect('/admin/whatsapp/index.php?' . http_build_query($back));
+}
+
 $q = trim((string) ($_GET['q'] ?? ''));
 $estado = (string) ($_GET['estado'] ?? 'todos');
 $selectedId = (int) ($_GET['id'] ?? 0);
@@ -214,12 +262,25 @@ include __DIR__ . '/../layouts/nav.php';
                             </div>
                         </div>
                     </div>
-                    <div class="d-flex gap-2 flex-wrap">
+                    <div class="d-flex gap-2 flex-wrap align-items-center">
                         <?php if (!empty($selected['converted']) && !empty($selected['matricula_id'])): ?>
                             <a class="btn btn-success btn-sm" href="<?= e(app_url('/admin/matriculas/show.php?id=' . (int) $selected['matricula_id'])) ?>">
                                 <i class="fa-solid fa-circle-check me-1"></i>Ver matrícula <?= e($selected['matricula_code'] ?? '') ?>
                             </a>
                         <?php endif; ?>
+                        <form method="post" class="d-inline m-0">
+                            <input type="hidden" name="accion" value="handoff">
+                            <input type="hidden" name="id" value="<?= (int) $selected['id'] ?>">
+                            <input type="hidden" name="q" value="<?= e($q) ?>">
+                            <input type="hidden" name="estado" value="<?= e($estado) ?>">
+                            <?php if (!empty($selected['handoff'])): ?>
+                                <input type="hidden" name="handoff" value="0">
+                                <button class="btn btn-success btn-sm"><i class="fa-solid fa-robot me-1"></i>Reactivar bot</button>
+                            <?php else: ?>
+                                <input type="hidden" name="handoff" value="1">
+                                <button class="btn btn-warning btn-sm"><i class="fa-solid fa-user-headset me-1"></i>Pasar a asesor humano</button>
+                            <?php endif; ?>
+                        </form>
                     </div>
                 </div>
                 <div class="wa-chat-body" id="waChatBody">
