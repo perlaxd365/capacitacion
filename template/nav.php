@@ -67,7 +67,7 @@ if (session_status() === PHP_SESSION_NONE) {
                         </li>
 
                         <li class="nav-item ms-lg-2">
-                            <button onclick="abrirFormulario('Curso Taller Especializado 3 Meses')" class="btn-especial">
+                            <button onclick="abrirFormulario('Morfofuncional / Anatomía I')" class="btn-especial">
                                 Matricularme
                             </button>
                         </li>

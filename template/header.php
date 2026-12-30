@@ -2,16 +2,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Cursos de primeros auxilios, RCP, inyectoterapia y capacitaciones médicas en Chimbote. Aprende con profesionales. Cupos limitados.">
+        content="Cursos de Anatomía I, Preparatoria para Medicina, Ecografía Abdominal y Ecografía Gineco-Obstétrica en Chimbote y Nuevo Chimbote. Aprende con profesionales. Cupos limitados.">
 
     <meta name="keywords"
-        content="cursos primeros auxilios Chimbote, RCP Chimbote, inyectoterapia Perú, capacitaciones médicas">
+        content="curso anatomía Chimbote, preparatoria medicina Chimbote, ecografía abdominal Nuevo Chimbote, ecografía gineco-obstétrica, capacitaciones médicas">
 
     <meta name="author" content="Capacitaciones Médicas Bahía">
 
 
     <meta property="og:title"
-        content="Cursos de primeros auxilios, RCP, inyectoterapia y capacitaciones médicas en Chimbote. Aprende con profesionales. Cupos limitados. en Chimbote">
+        content="Cursos de Anatomía I, Preparatoria para Medicina y Ecografías en Chimbote y Nuevo Chimbote. Cupos limitados.">
     <meta property="og:description" content=" Curso práctico en Chimbote. Cupos limitados.">
     <meta property="og:image" content="https://capacitacion.clinica-bahia.com/img/logo.png">
     <meta property="og:url" content="https://capacitacion.clinica-bahia.com/">

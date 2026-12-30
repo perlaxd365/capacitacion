@@ -424,7 +424,7 @@ include 'template/header.php';
 
                     <p class="mb-4" style="font-size: 1.1rem;">
                         Aprende con capacitaciones prácticas en salud:
-                        inyectoterapia, suturas, ecografías, RCP y más.
+                        anatomía, preparatoria para medicina, ecografía abdominal y gineco-obstétrica, y más.
                     </p>
 
                     <p>
@@ -437,7 +437,7 @@ include 'template/header.php';
                     </p>
                     <div class="d-flex gap-3">
 
-                        <button onclick="abrirFormulario('Curso Taller Especializado 3 Meses')" class="btn-especial">
+                        <button onclick="abrirFormulario('Morfofuncional / Anatomía I')" class="btn-especial">
                             Matricularme
                         </button>
                     </div>
@@ -455,47 +455,19 @@ include 'template/header.php';
                         <div class="coverflow-track">
 
                             <div class="coverflow-slide">
-                                <img src="img/3meses.png" alt="Curso especializado en salud">
+                                <img src="img/morfofuncional.png" alt="Curso Morfofuncional / Anatomía I">
                             </div>
 
                             <div class="coverflow-slide">
-                                <img src="img/heridas.png" alt="Curso de heridas y suturas">
+                                <img src="img/preparatoria.png" alt="Preparatoria para Medicina">
                             </div>
 
                             <div class="coverflow-slide">
-                                <img src="img/banco12agosto.png" alt="Preparatoria para medicina">
+                                <img src="img/ecografia_gineco.png" alt="Curso de Ecografía Gineco-Obstétrica Básica">
                             </div>
 
                             <div class="coverflow-slide">
-                                <img src="img/INYECTO_BASICA.png" alt="Inyectoterapia básica">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/rayos.png" alt="Lectura radiológica">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/inyecto_avanzada.png" alt="Inyectoterapia avanzada">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/signos.png" alt="Signos vitales">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/primeros_auxilios.png" alt="Primeros auxilios y RCP">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/seminario2.png" alt="Seminario de anatomía">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/farmaco.png" alt="Farmacología">
-                            </div>
-
-                            <div class="coverflow-slide">
-                                <img src="img/seminario.png" alt="Seminario de emergencias">
+                                <img src="img/ecografia_abdominal.jpg" alt="Curso de Ecografía Abdominal Básica">
                             </div>
 
                         </div>
@@ -505,67 +477,13 @@ include 'template/header.php';
                 </div>
 
             </div>
-        </div>
-
-    </section>
-
-
-
-
-    <!-- CURSO ESPECIAL DESTACADO -->
-    <!-- CURSO ESPECIAL PRO -->
-    <section class="curso-especial">
-
-        <div class="curso-box">
-
-            <div class="row align-items-center">
-
-                <!-- TEXTO -->
-                <div class="col-md-6">
-
-                    <h2 class="curso-titulo mb-3">
-                        Curso Taller Especializado en Salud
-                    </h2>
-
-                    <p class="curso-sub mb-4">
-                        Formación práctica para desarrollar habilidades reales en el área clínica.
-                    </p>
-
-                    <div class="curso-lista">
-                        <p>✔️ Inyectoterapia</p>
-                        <p>✔️ Primeros Auxilios</p>
-                        <p>✔️ RCP</p>
-                        <p>✔️ 100% práctico</p>
-                    </div>
-
-                    <div class="curso-info mt-4">
-                        <p><strong>Duración:</strong> 3 meses</p>
-                        <p><strong>Días:</strong> Viernes</p>
-                        <p><strong>Horario:</strong> 4:00 pm – 7:00 pm</p>
-                        <p><strong>Inversión Total:</strong> S/300</p>
-                        <p><strong>Mensual:</strong> S/120</p>
-                        <p><strong>Incluye:</strong> Certificado + Materiales</p>
-                        <p><strong>Dias:</strong>Lunes, Miercoles o Viernes, tú eliges !</p>
-                    </div>
-
-                    <div class="mt-4">
-                        <button onclick="abrirFormulario('Curso Taller Especializado 3 Meses')" class="btn-especial">
-                            Matricularme
-                        </button>
-                    </div>
-
-                </div>
-
-                <!-- IMAGEN -->
-                <div class="col-md-6 text-center">
-                    <img src="img/3meses.png" class="img-fluid" style="border-radius:15px; max-height:450px;">
-                </div>
-
-            </div>
 
         </div>
 
     </section>
+
+
+
 
 
     <!-- CURSOS -->
@@ -579,204 +497,16 @@ include 'template/header.php';
 
             <div class="row g-4">
 
-<!-- ECOGRAFÍA ABDOMINAL -->
-<div class="col-md-4 d-flex" data-aos="fade-up">
-    <div class="card card-curso w-100"
-        onclick="abrirFormulario('Ecografía Abdominal Básica y Gineco - Obstétrica')"
-        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
-
-        <div style="position: relative;">
-            <img src="img/ecografia_abdominal.jpg" class="card-img-top">
-            <div class="card-img-overlay-custom"></div>
-
-            <span style="
-                        background:#19B5C8;
-                        color:white;
-                        padding:6px 12px;
-                        border-radius:20px;
-                        font-size:12px;
-                        position:absolute;
-                        top:10px;
-                        left:10px;
-                        font-weight:bold;">
-                🩺 ACTIVO
-            </span>
-        </div>
-
-        <div class="card-body">
-            <div>
-                <div class="icono-curso mb-2">
-                    <i class="fa-solid fa-wave-square"></i>
-                </div>
-
-                <h5 class="fw-bold">
-                    Ecografía Abdominal Básica y Gineco - Obstétrica
-                </h5>
-
-                <p class="text-muted">
-                    Dirigido por el Dr. Ronald Huerta, especialista en Radiología.
-                </p>
-
-                <hr>
-
-                <ul style="text-align:left;">
-                    <li class="text-muted">
-                        ✅ Dirigido a preinternos e internos de Medicina, médicos generales y especialistas en Cirugía General.
-                    </li>
-                    <li class="text-muted">
-                        ✅ Fortalece tus conocimientos en ecografía abdominal.
-                    </li>
-                    <li class="text-muted">
-                        ✅ Desarrolla habilidades prácticas con práctica supervisada.
-                    </li>
-                </ul>
-
-                <hr>
-
-                <p class="text-muted mb-1">
-                    <strong>👨‍⚕️ Ponente:</strong> Dr. Ronald Huerta – Especialista en Radiología
-                </p>
-
-                <p class="text-muted mb-1">
-                    <strong>📅 Inicio:</strong> Sábado 28 de noviembre
-                </p>
-
-                <p class="text-muted mb-1">
-                    <strong>⏰ Hora:</strong> 5:00 p.m.
-                </p>
-
-                <p class="text-muted mb-1">
-                    <strong>📖 Modalidad de aprendizaje:</strong> Teoría lunes, prácticas miércoles y viernes
-                </p>
-
-                <p class="text-muted mb-1">
-                    <strong>📍 Lugar:</strong> Urb. Santa Rosa MZ F' LT 30 – Av. Anchoveta, a media cuadra de Clínica Bahía
-                </p>
-
-                <p class="text-muted mb-2">
-                    <strong>📍 Modalidad:</strong> Presencial
-                </p>
-
-                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                    ✅ Certificado incluido
-                </p>
-
-                <span class="badge-curso mb-3 d-inline-block" style="font-size:18px;">
-                    S/ 900
-                </span>
-
-                <p class="text-muted mb-2" style="font-size:13px;">
-                    También puedes pagar en dos partes.
-                </p>
-
-                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                    ⚠️ Cupos limitados
-                </p>
-            </div>
-
-            <button class="btn btn-curso text-white w-100">
-                🩺 Inscribirme ahora
-            </button>
-        </div>
-    </div>
-</div>
-<!-- INYECTOTERAPIA BÁSICA -->
-<div class="col-md-4 d-flex" data-aos="fade-up">
-    <div class="card card-curso w-100"
-        onclick="abrirFormulario('Inyectoterapia Básica')"
-        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
-
-        <div style="position: relative;">
-            <img src="img/INYECTO_BASICA.png" class="card-img-top">
-            <div class="card-img-overlay-custom"></div>
-
-            <span style="
-                        background:#19B5C8;
-                        color:white;
-                        padding:6px 12px;
-                        border-radius:20px;
-                        font-size:12px;
-                        position:absolute;
-                        top:10px;
-                        left:10px;
-                        font-weight:bold;">
-                💉 ACTIVO
-            </span>
-        </div>
-
-        <div class="card-body">
-            <div>
-                <div class="icono-curso mb-2">
-                    <i class="fa-solid fa-syringe"></i>
-                </div>
-
-                <h5 class="fw-bold">Inyectoterapia Básica</h5>
-                <hr>
-
-                <ul style="text-align:left;">
-                    <li class="text-muted">
-                        ✅ Ideal para personas que desean adquirir una habilidad práctica desde cero y mejorar sus
-                        oportunidades en el sector salud.
-                    </li>
-                    <li class="text-muted">
-                        ✅ Fundamentos de inyectoterapia y bioseguridad.
-                    </li>
-                    <li class="text-muted">
-                        ✅ Vías de administración y técnicas correctas.
-                    </li>
-                    <li class="text-muted">
-                        ✅ Práctica guiada y supervisada.
-                    </li>
-                </ul>
-
-                <hr>
-
-                <p class="text-muted mb-1">
-                    <strong>📅 Inicio:</strong> Sábado
-                </p>
-
-                <p class="text-muted mb-1">
-                    <strong>⏰ Horario:</strong> 4:00 PM – 7:00 PM
-                </p>
-
-                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                    ✅ Incluye materiales
-                </p>
-
-                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                    ✅ Incluye certificado
-                </p>
-
-                <p class="text-muted mb-2">
-                    <strong>📍 Modalidad:</strong> Presencial
-                </p>
-
-                <span class="badge-curso mb-3 d-inline-block" style="font-size:18px;">
-                    S/29
-                </span>
-
-                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                    ⚠️ Cupos limitados
-                </p>
-            </div>
-
-            <button class="btn btn-curso text-white w-100">
-                💉 Inscribirme ahora
-            </button>
-        </div>
-    </div>
-</div>
-                <!-- HERIDAS Y SUTURAS -->
-                <div class="col-md-4 d-flex order-first" data-aos="fade-up">
+                <!-- MORFOFUNCIONAL / ANATOMÍA I -->
+                <div class="col-md-4 d-flex" data-aos="fade-up">
                     <div class="card card-curso w-100"
-                        onclick="abrirFormulario('Curso Taller de Heridas y Suturas')"
+                        onclick="abrirFormulario('Morfofuncional / Anatomía I')"
                         style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/heridas.png" class="card-img-top">
+                            <img src="img/morfofuncional.png" class="card-img-top" alt="Curso Morfofuncional / Anatomía I">
                             <div class="card-img-overlay-custom"></div>
 
-                            <!-- ETIQUETA ACTIVO -->
                             <span style="
                                         background:#19B5C8;
                                         color:white;
@@ -787,1261 +517,237 @@ include 'template/header.php';
                                         top:10px;
                                         left:10px;
                                         font-weight:bold;">
-                                🩹 ACTIVO
+                                🩺 ACTIVO
                             </span>
                         </div>
 
                         <div class="card-body">
-
                             <div>
-
                                 <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-scissors"></i>
+                                    <i class="fa-solid fa-bone"></i>
                                 </div>
 
                                 <h5 class="fw-bold">
-                                    Curso Taller de Heridas y Suturas
+                                    Morfofuncional / Anatomía I
                                 </h5>
 
                                 <p class="text-muted">
-                                    Una excelente oportunidad para ampliar tus conocimientos en
-                                    procedimientos básicos de atención de heridas y técnicas de sutura.
+                                    ¡Fortalece tus conocimientos en Anatomía! Curso exclusivo para Chimbote,
+                                    dirigido a estudiantes o pre-estudiantes de Medicina.
                                 </p>
 
                                 <hr>
 
                                 <ul style="text-align:left;">
-
                                     <li class="text-muted">
-                                        ✅ Tipos de heridas y manejo adecuado
+                                        ✅ Docente: Dr. Ronald Huerta
                                     </li>
-
                                     <li class="text-muted">
-                                        ✅ Técnicas básicas de sutura
+                                        ✅ Dirigido a estudiantes o pre-estudiantes de Medicina
                                     </li>
-
                                     <li class="text-muted">
-                                        ✅ Uso correcto de instrumentos
+                                        ✅ Modalidad teórico-práctico presencial
                                     </li>
-
                                     <li class="text-muted">
-                                        ✅ Limpieza y curación de heridas
+                                        ✅ Clases 2 veces por semana: miércoles y viernes
                                     </li>
-
                                     <li class="text-muted">
-                                        ✅ Práctica guiada y certificado
+                                        ✅ Horario: 10:00 a.m. – 1:00 p.m.
                                     </li>
-
+                                    <li class="text-muted">
+                                        ✅ Duración: 12 semanas
+                                    </li>
                                 </ul>
 
                                 <hr>
 
                                 <p class="text-muted mb-1">
-                                    <strong>📅 Fecha:</strong> Sábado 28 de noviembre
+                                    <strong>📅 Inicio:</strong> 6 de enero
                                 </p>
 
                                 <p class="text-muted mb-1">
-                                    <strong>⏰ Horario:</strong> 4:00 pm – 7:00 pm
-                                </p>
-
-                                <p class="text-muted mb-1">
-                                    <strong>📍 Lugar:</strong> Chimbote
-                                </p>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    ✅ Materiales incluidos
-                                </p>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    ✅ Certificado incluido
+                                    <strong>📍 Lugar:</strong> Urb. Santa Rosa F'30 – Nuevo Chimbote
                                 </p>
 
                                 <p class="text-muted mb-2">
                                     <strong>📍 Modalidad:</strong> Presencial
                                 </p>
 
-                                <span class="badge-curso mb-3 d-inline-block" style="font-size:14px;">
-                                    Inversión: S/39
-                                </span>
-
-                                <p class="text-muted mb-2">
-                                    <strong>📲 Reserva:</strong>
-                                    <a href="https://wa.me/51982153926?text=Hola,%20quiero%20reservar%20el%20curso%20de%20Heridas%20y%20Suturas"
-                                        target="_blank" style="color:#198754; font-weight:bold;">WhatsApp 982 153 926</a>
-                                </p>
-
-                                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                                    ⚠️ Cupos limitados
-                                </p>
-
-                            </div>
-
-                            <button class="btn btn-curso text-white w-100">
-                                🩹 Inscribirme ahora
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- PREUNIVERSITARIO MEDICINA -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100"
-                        onclick="window.open('https://docs.google.com/forms/d/1jupmhJOnLdsgGNkCsLPUIXM6YSjAG2vOoEYO9A6uAmM/edit','_blank')"
-                        style="cursor:pointer;">
-
-                        <div style="position: relative;">
-                            <img src="img/banco12agosto.png" class="card-img-top">
-
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA -->
-                            <span style="
-                background:#00c853;
-                color:white;
-                padding:6px 12px;
-                border-radius:20px;
-                font-size:12px;
-                position:absolute;
-                top:10px;
-                left:10px;
-                font-weight:bold;">
-                                🎓 PREPARATORIA MEDICINA
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-user-graduate"></i>
-                                </div>
-
-                                <h5 class="fw-bold">
-                                    🎓 ¡PREPÁRATE PARA INGRESAR A MEDICINA! 🩺
-                                </h5>
-
-                                <hr>
-
-                                <p class="text-muted">
-                                    ¿Estás en 3.º, 4.º o 5.º de secundaria y sueñas con estudiar Medicina?
-                                </p>
-
-                                <p class="text-muted">
-                                    🚀 Prepárate con una formación enfocada en el ingreso a las carreras de Medicina.
-                                </p>
-
-                                <hr>
-
-                                <strong>📚 ¿QUÉ APRENDERÁS?</strong>
-
-                                <ul style="text-align:left;">
-                                    <li class="text-muted">🦴 Anatomía y Fisiología</li>
-                                    <li class="text-muted">🧬 Biología</li>
-                                    <li class="text-muted">⚗️ Química</li>
-                                    <li class="text-muted">📐 Física</li>
-                                    <li class="text-muted">🎯 Tópicos Selectos de Matemática</li>
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted">
-                                    📖 <strong>Desarrollo de acuerdo a los prospectos de:</strong><br>
-                                    UPCH, UNT y UNS
-                                </p>
-
-                                <hr>
-
-                                <strong>👨‍🏫 DOCENTES CON EXPERIENCIA</strong>
-
-                                <p class="text-muted">
-                                    Especializados en preparación preuniversitaria y áreas de Ciencias de la Salud.
-                                </p>
-
-                                <hr>
-
-                                <strong>⏰ HORARIOS</strong>
-
-                                <ul style="text-align:left;">
-                                    <li class="text-muted">
-                                        📅 Miércoles y viernes: 4:00 p. m. – 6:30 p. m.
-                                    </li>
-                                    <li class="text-muted">
-                                        📅 Sábados: 8:00 a. m. – 1:30 p. m.
-                                    </li>
-                                    <li class="text-muted">
-                                        📚 3 días a la semana
-                                    </li>
-                                    <li class="text-muted">
-                                        📖 Total de 16 semanas
-                                    </li>
-                                </ul>
-
-                                <div style="
-                    background:#e8fff1;
-                    border-left:4px solid #00c853;
-                    padding:12px;
-                    border-radius:10px;
-                    margin-bottom:15px;
-                    font-size:13px;
-                    font-weight:600;
-                    color:#087f23;">
-                                    🎓 PREPARATORIA PARA INGRESO A MEDICINA
-                                </div>
-
-                            </div>
-
-                            <button class="btn btn-success w-100">
-                                📝 Inscribirme
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- CURSO ESPECIAL (CARD) -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100"
-                        style="border:2px solid #f4b400; box-shadow:0 15px 40px rgba(244,180,0,.25);"
-                        onclick="abrirFormulario('Curso Taller Especializado 3 Meses')">
-                        <div style="position: relative;">
-                            <img src="img/3meses.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA PREMIUM -->
-                            <span style="
-                                    background:linear-gradient(135deg,#f4b400,#ff6f00);
-                                    color:white;
-                                    padding:8px 15px;
-                                    border-radius:25px;
-                                    font-size:12px;
-                                    position:absolute;
-                                    top:10px;
-                                    left:10px;
-                                    font-weight:bold;
-                                    letter-spacing:.5px;">
-                                ⭐ PROGRAMA PREMIUM
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-3">
-                                    <i class="fa-solid fa-user-doctor"></i>
-                                </div>
-
-                                <h5 class="fw-bold" style="color:#0d3b66;">
-                                    Curso Taller Especializado en Salud
-                                </h5>
-
-                                <p class="text-muted" style="font-size:14px;">
-                                    Formación intensiva orientada al desarrollo de competencias clínicas reales,
-                                    diseñada para estudiantes y profesionales que desean destacar en el sector salud.
-                                </p>
-
-                                <div style="
-                    background:#fff8e1;
-                    border-left:4px solid #f4b400;
-                    padding:12px;
-                    border-radius:10px;
-                    margin-bottom:15px;
-                    font-size:13px;
-                    font-weight:600;
-                    color:#7a5200;">
-                                    🏆 Nuestro programa más completo y exclusivo.
-                                </div>
-
-                                <hr>
-
-                                <ul style="text-align:left;">
-
-                                    <li class="text-muted">
-                                        💉 Inyectoterapia Básica y Avanzada
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🚑 Primeros Auxilios y Atención de Emergencias
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ❤️ RCP Básico y Soporte Inicial
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🩹 Heridas y Suturas
-                                    </li>
-
-                                    <li class="text-muted">
-                                        👨‍⚕️ Entrenamiento práctico supervisado
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🎓 Certificación al finalizar
-                                    </li>
-
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1">
-                                    <strong>📆 Duración:</strong> 3 meses
-                                </p>
-
-                                <p class="text-muted mb-1">
-                                    <strong>📅 Días:</strong> Viernes
-                                </p>
-
-                                <p class="text-muted mb-3">
-                                    <strong>⏰ Horario:</strong> 4:00 pm – 7:00 pm
-                                </p>
-
-                                <!-- PRECIO PREMIUM -->
-                                <div style="
-                                    background:linear-gradient(135deg,#0d3b66,#19B5C8);
-                                    color:white;
-                                    border-radius:15px;
-                                    padding:18px;
-                                    text-align:center;
-                                    margin-bottom:15px;">
-
-                                    <small style="opacity:.9;">
-                                        INVERSIÓN MENSUAL
-                                    </small>
-
-                                    <div style="
-                                        font-size:32px;
-                                        font-weight:700;
-                                        line-height:1;">
-                                        S/120
-                                    </div>
-
-                                    <small>
-                                        Pago mensual
-                                    </small>
-                                </div>
-
-                                <div style="
-                        text-align:center;
-                        background:#f8f9fa;
-                        border-radius:10px;
-                        padding:10px;
-                        margin-bottom:10px;">
-
-                                    <strong style="color:#0d3b66;">
-                                        Inversión Total: S/300
-                                    </strong>
-
-                                </div>
-
-                                <p style="
-                    color:#dc3545;
-                    font-size:13px;
-                    font-weight:bold;
-                    text-align:center;">
-                                    ⚠️ Vacantes limitadas
-                                </p>
-
-                            </div>
-
-                            <button class="btn text-white w-100" style="
-                                background:linear-gradient(135deg,#f4b400,#ff6f00);
-                                border:none;
-                                font-weight:700;
-                                padding:12px;
-                                border-radius:30px;">
-                                🚀 Reservar mi Vacante
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- CURSO PRIMEROS AUXILIOS + RCP ACTIVO -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-
-                    <div class="card card-curso w-100"
-                        onclick="abrirFormulario('Primeros Auxilios y RCP Básico')"
-                        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
-
-                        <div style="position: relative;">
-
-                            <img src="img/primeros_auxilios.png"
-                                class="card-img-top">
-
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA ACTIVO -->
-                            <span style="
-                background:#19B5C8;
-                color:white;
-                padding:6px 12px;
-                border-radius:20px;
-                font-size:12px;
-                position:absolute;
-                top:10px;
-                left:10px;
-                font-weight:bold;">
-                                🚑 ACTIVO
-                            </span>
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-heart-pulse"></i>
-                                </div>
-
-                                <h5 class="fw-bold">
-                                    Primeros Auxilios y RCP Básico
-                                </h5>
-
-                                <hr>
-
-                                <p class="text-muted">
-                                    Aprende de manera práctica cómo actuar correctamente
-                                    ante situaciones de emergencia.
-                                </p>
-
-                                <ul style="text-align:left;">
-
-                                    <li class="text-muted">
-                                        ✅ Primeros auxilios y atención de emergencias
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ❤️ Reanimación cardiopulmonar (RCP)
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🔥 Atención de quemaduras
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🩸 Control de hemorragias
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ☠️ Manejo de intoxicaciones
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🐍 Atención de mordeduras
-                                    </li>
-
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1">
-                                    <strong>📅 Fecha:</strong>
-                                    Viernes 20 de noviembre
-                                </p>
-
-                                <p class="text-muted mb-1">
-                                    <strong>⏰ Horario:</strong>
-                                    5:00 p.m. – 8:00 p.m.
-                                </p>
-
-                                <p class="text-muted mb-2">
-                                    <strong>📍 Modalidad:</strong>
-                                    100% presencial – Chimbote
-                                </p>
-
-                                <!-- INVERSIÓN -->
                                 <div style="
                                         background:#e8fff1;
                                         border-left:4px solid #00c853;
                                         padding:12px;
                                         border-radius:10px;
                                         margin-bottom:15px;
-                                        text-align:center;
-                                    ">
+                                        text-align:center;">
 
                                     <div style="
                                         color:#0d6efd;
                                         font-size:32px;
                                         font-weight:800;
-                                        line-height:1.2;
-                                    ">
-                                        S/29
+                                        line-height:1.2;">
+                                        S/850
                                     </div>
 
                                     <div style="
                                             color:#198754;
                                             font-size:13px;
-                                            font-weight:bold;
-                                        ">
-                                        🎓 Certificación + QR
+                                            font-weight:bold;">
+                                        ✅ Certificado incluido
                                     </div>
-
                                 </div>
 
-                                <p style="
-                                    color:#198754;
-                                    font-size:13px;
-                                    font-weight:bold;
-                                    text-align:center;
-                                ">
-                                    📲 Reserva: WhatsApp 982 153 926
+                                <p style="color:#198754; font-size:13px; font-weight:bold; text-align:center;">
+                                    📲 Informes: WhatsApp 982 153 926
                                 </p>
 
-                                <p style="
-                                    color:#dc3545;
-                                    font-size:13px;
-                                    font-weight:bold;
-                                    text-align:center;
-                                ">
-                                    ⚠️ ¡Inscripciones abiertas! Cupos limitados
+                                <p style="color:#dc3545; font-size:13px; font-weight:bold; text-align:center;">
+                                    ⚠️ Cupos limitados
                                 </p>
-
                             </div>
 
                             <button class="btn btn-curso text-white w-100">
-                                🚑 Inscribirme ahora
+                                🩺 Inscribirme ahora
                             </button>
-
                         </div>
 
                     </div>
-
                 </div>
 
-                <!-- INYECTOTERAPIA -->
+                <!-- PREPARATORIA PARA MEDICINA -->
                 <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
+                    <div class="card card-curso w-100"
+                        onclick="abrirFormulario('Preparatoria para Medicina')"
+                        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/INYECTO_BASICA.png" class="card-img-top">
+                            <img src="img/preparatoria.png" class="card-img-top" alt="Preparatoria para Medicina">
                             <div class="card-img-overlay-custom"></div>
 
                             <span style="
-                                background:#19B5C8;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                💉 FINALIZADO
+                                        background:#19B5C8;
+                                        color:white;
+                                        padding:6px 12px;
+                                        border-radius:20px;
+                                        font-size:12px;
+                                        position:absolute;
+                                        top:10px;
+                                        left:10px;
+                                        font-weight:bold;">
+                                🎓 ACTIVO
                             </span>
                         </div>
 
                         <div class="card-body">
                             <div>
                                 <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-syringe"></i>
+                                    <i class="fa-solid fa-user-graduate"></i>
                                 </div>
 
-                                <h5 class="fw-bold">Inyectoterapia Básica</h5>
+                                <h5 class="fw-bold">
+                                    Preparatoria para Medicina
+                                </h5>
+
+                                <p class="text-muted">
+                                    ¡Tu futuro en Medicina comienza aquí! Prepárate desde ahora para alcanzar tus metas.
+                                </p>
+
                                 <hr>
 
-                                <ul>
+                                <strong>🎯 Dirigido a:</strong>
+                                <ul style="text-align:left;">
                                     <li class="text-muted">
-                                        📌 Ideal para:
-                                        Personas que desean adquirir una habilidad práctica desde cero y mejorar sus
-                                        oportunidades en el sector salud
+                                        ✅ Estudiantes de 3.º, 4.º y 5.º de secundaria
                                     </li>
-
                                     <li class="text-muted">
-                                        📅 Fecha: Sábado 15 de agosto
-                                    </li>
-
-                                    <li class="text-muted">
-                                        👨‍⚕️ Ponente:
-                                        Ysabel Torres (Encargada en Clínica Bahía)
-                                        Médico Anestesiólogo (especialista en procedimientos clínicos)
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📍 Ubicación:
-                                        Urb. Santa Rosa F'30
-                                        A media cuadra de Clínica Bahía – Nuevo Chimbote
+                                        ✅ Egresados de secundaria que desean ingresar a la carrera de Medicina
                                     </li>
                                 </ul>
 
                                 <hr>
 
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    ✅ Incluye materiales + certificación
+                                <strong>🔬 Áreas de aprendizaje:</strong>
+                                <ul style="text-align:left;">
+                                    <li class="text-muted">🧬 Biología</li>
+                                    <li class="text-muted">🩺 Anatomía y Fisiología</li>
+                                    <li class="text-muted">⚛️ Física</li>
+                                    <li class="text-muted">🧪 Química</li>
+                                    <li class="text-muted">📐 Matemática</li>
+                                </ul>
+
+                                <hr>
+
+                                <p class="text-muted">
+                                    📖 <strong>Desarrollo de acuerdo a los prospectos de admisión de:</strong><br>
+                                    UPCH, UNT y UNS
+                                </p>
+
+                                <hr>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📅 Inicio:</strong> 6 de enero
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>⏰ Horario:</strong> Lunes, miércoles y viernes: 3:00 p.m. – 7:00 p.m.
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📆 Duración:</strong> 16 semanas
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📍 Lugar:</strong> Urb. Santa Rosa F-30, Nuevo Chimbote
+                                    (a media cuadra de Clínica Bahía)
                                 </p>
 
                                 <p class="text-muted mb-2">
                                     <strong>📍 Modalidad:</strong> Presencial
                                 </p>
 
-                                <span class="badge-curso mb-3 d-inline-block" style="font-size:18px;">
-                                    S/30
+                                <span class="badge-curso mb-3 d-inline-block" style="font-size:16px;">
+                                    Mensual: S/300 · Completo: S/850
                                 </span>
 
-                                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
+                                <p style="color:#198754; font-size:13px; font-weight:bold; text-align:center;">
+                                    📲 Informes: WhatsApp 982 153 926
+                                </p>
+
+                                <p style="color:#dc3545; font-size:13px; font-weight:bold; text-align:center;">
                                     ⚠️ Cupos limitados
                                 </p>
                             </div>
 
-                            <button class="btn btn-curso disabled text-white w-100">
-                                Finalizado
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-                <!-- RAYOS X -->
-                <div class="col-md-4 d-flex " data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/rayos.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA ACTIVO -->
-                            <span style="
-                                    background:#dc3545;
-                                    color:white;
-                                    padding:6px 12px;
-                                    border-radius:20px;
-                                    font-size:12px;
-                                    position:absolute;
-                                    top:10px;
-                                    left:10px;
-                                    font-weight:bold;">
-                                🩹 FINALIZADO
-                            </span>
-                            🩹 FINALIZADO </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-x-ray"></i>
-                                </div>
-
-                                <h5 class="fw-bold">
-                                    Lectura Radiológica Pulmonar
-                                </h5>
-
-                                <p class="text-muted">
-                                    De lo Normal a lo Patológico
-                                </p>
-
-                                <hr>
-
-                                <ul style="text-align:left;">
-
-                                    <li class="text-muted">
-                                        ✅ Anatomía radiológica del tórax normal
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Interpretación sistemática de la radiografía
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Patologías pulmonares más frecuentes
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Casos clínicos reales
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Certificado incluido
-                                    </li>
-
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1">
-                                    <strong>👨‍⚕️ Ponente:</strong> Dr. Ronald Huerta
-                                </p>
-
-                                <p class="text-muted mb-1">
-                                    <strong>📅 Fecha:</strong> Viernes 26 de junio
-                                </p>
-
-                                <p class="text-muted mb-1">
-                                    <strong>⏰ Horario:</strong> 5:00 p.m. – 8:00 p.m.
-                                </p>
-
-                                <p class="text-muted mb-2">
-                                    <strong>📍 Modalidad:</strong> Presencial y Virtual
-                                </p>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    ✅ Material digital + Certificado
-                                </p>
-
-                                <span class="badge-curso mb-3 d-inline-block" style="font-size:14px;">
-                                    Vacantes limitadas
-                                </span>
-
-                                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                                    ⚠️ Reserva tu vacante hoy
-                                </p>
-
-                            </div>
-
-
-                            <button class="btn btn-curso disabled text-white w-100">
-                                Finalizado
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- INYECTO AVANZADA -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/inyecto_avanzada.png" class="card-img-top">
-                            <span style="
-                                background:#dc3545;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                💉 FINALIZADO
-                            </span>
-                            💉 ACTIVO
-                            </span>
-                            <div class="card-img-overlay-custom"></div>
-                        </div>
-
-                        <div class="card-body">
-                            <div>
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-syringe"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Inyectoterapia Avanzada</h5>
-                                <hr>
-
-                                <ul>
-                                    <li class="text-muted">
-                                        📌 Ideal para:
-                                        Personal de salud y estudiantes que desean perfeccionar técnicas avanzadas
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📅 Fecha:
-                                        Viernes 19 de junio
-                                    </li>
-                                    <li class="text-muted">
-                                        ⏰ Horario:
-                                        4:00 pm – 7:00 pm
-                                    </li>
-                                    <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                        ✅ Certificado incluido
-                                    </p>
-                                    <li class="text-muted">
-                                        👨‍⚕️ Instructor:
-                                        Profesional especialista en procedimientos clínicos
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📍 Ubicación:
-                                        Urb. Santa Rosa F'30
-                                        A media cuadra de Clínica Bahía – Nuevo Chimbote
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📚 Modalidad:
-                                        Teórico – práctico
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🧪 Incluye:
-                                        Canalización, manejo de vías, técnicas avanzadas, práctica intensiva y
-                                        certificado
-                                    </li>
-                                </ul>
-
-                                <hr>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    Costo S/49 | 19 de junio
-                                </span>
-                            </div>
-
-                            <button class="btn btn-curso disabled text-white w-100">
-                                Finalizado
+                            <button class="btn btn-curso text-white w-100">
+                                🎓 Inscribirme ahora
                             </button>
                         </div>
 
                     </div>
                 </div>
 
-
-
-
-
-                <!-- CURSO RCP ACTIVO -->
+                <!-- ECOGRAFÍA GINECO-OBSTÉTRICA BÁSICA -->
                 <div class="col-md-4 d-flex" data-aos="fade-up">
                     <div class="card card-curso w-100"
-                        onclick="abrirFormulario('Primeros Auxilios y RCP Básico')"
+                        onclick="abrirFormulario('Ecografía Gineco-Obstétrica Básica')"
                         style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
                         <div style="position: relative;">
-                            <img src="img/primeros_auxilios.png" class="card-img-top">
+                            <img src="img/ecografia_gineco.png" class="card-img-top" alt="Curso de Ecografía Gineco-Obstétrica Básica">
                             <div class="card-img-overlay-custom"></div>
 
                             <span style="
-                                background:#19B5C8;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                🚑 ACTIVO
+                                        background:#19B5C8;
+                                        color:white;
+                                        padding:6px 12px;
+                                        border-radius:20px;
+                                        font-size:12px;
+                                        position:absolute;
+                                        top:10px;
+                                        left:10px;
+                                        font-weight:bold;">
+                                🩺 ACTIVO
                             </span>
-                        </div>
-
-                        <div class="card-body">
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-heart-pulse"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Primeros Auxilios y RCP Básico</h5>
-
-                                <hr>
-
-                                <ul>
-                                    <li class="text-muted">✅ Primeros auxilios y atención de emergencias</li>
-                                    <li class="text-muted">❤️ Reanimación cardiopulmonar (RCP)</li>
-                                    <li class="text-muted">🔥 Atención de quemaduras</li>
-                                    <li class="text-muted">🩸 Control de hemorragias</li>
-                                    <li class="text-muted">☠️ Manejo de intoxicaciones</li>
-                                    <li class="text-muted">🐍 Atención de mordeduras</li>
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1"><strong>📅 Fecha:</strong> Viernes 20 de noviembre</p>
-                                <p class="text-muted mb-1"><strong>⏰ Horario:</strong> 5:00 p.m. – 8:00 p.m.</p>
-                                <p class="text-muted mb-2"><strong>📍 Modalidad:</strong> 100% presencial – Chimbote</p>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    Inversión: S/29
-                                </span>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    🎓 Certificación + QR
-                                </p>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    📲 Reserva: WhatsApp 982 153 926
-                                </p>
-
-                            </div>
-
-                            <button class="btn btn-curso text-white w-100">
-                                🚑 Inscribirme ahora
-                            </button>
-
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CURSO ESPECIAL (CARD) -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/seminario2.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <span style="
-                                background:#ff9800;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                🔥 NUEVO
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-brain"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Seminario de Anatomía</h5>
-
-                                <hr>
-
-                                <ul>
-                                    <li class="text-muted">🧠 Banco de preguntas CEPUNS + exámenes reales</li>
-                                    <li class="text-muted">📚 Enfoque en admisión</li>
-                                    <li class="text-muted">👨‍⚕️ Docente universitario</li>
-                                    <li class="text-muted">✔️ Anatomía y fisiología</li>
-                                    <li class="text-muted">✔️ Sistema tegumentario y osteología</li>
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1"><strong>📅 Fecha:</strong> Domingo 03 de mayo</p>
-                                <p class="text-muted mb-1"><strong>⏰ Hora:</strong> 10:00 AM – 1:00 PM</p>
-                                <p class="text-muted mb-2"><strong>📍 Ubicación:</strong> Urb. Santa Rosa F'30</p>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    S/10
-                                </span>
-
-                                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                                    ⚠️ Cupos limitados
-                                </p>
-
-                            </div>
-
-                            <button class="btn btn-curso text-white w-100 disabled">
-                                Finalizado
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- FARMACOLOGIA PRO -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/farmaco.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA DESTACADO -->
-                            <span style="
-                                background:#0d6efd;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                NUEVO
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-pills"></i>
-                                </div>
-
-                                <h5 class="fw-bold">
-                                    Farmacología Básica en Enfermería
-                                </h5>
-
-                                <p class="text-muted" style="font-size:14px;">
-                                    Aprende a administrar medicamentos de forma segura, evitando errores críticos en la
-                                    práctica clínica.
-                                </p>
-
-                                <hr>
-
-                                <ul style="text-align:left;">
-                                    <li class="text-muted">Contraindicaciones</li>
-                                    <li class="text-muted">Efectos adversos</li>
-                                    <li class="text-muted">Combinaciones medicamentosas</li>
-                                    <li class="text-muted">Cálculo de dosis</li>
-                                    <li class="text-muted">Vías de administración</li>
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1"><strong>Fecha:</strong> 25 Abril 2026</p>
-                                <p class="text-muted mb-1"><strong>Hora:</strong> 5:00 pm – 8:00 pm</p>
-                                <p class="text-muted mb-2"><strong>Modalidad:</strong> Presencial</p>
-
-                                <span class="badge-curso mb-3 d-inline-block" style="font-size:14px;">
-                                    S/29
-                                </span>
-
-                            </div>
-
-                            <button class="btn btn-curso disabled text-white w-100">
-                                No disponible
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- SUTURAS -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/heridas.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-                        </div>
-
-                        <div class="card-body">
-                            <div>
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-scissors"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Manejo de Heridas y Suturas</h5>
-
-                                <hr>
-
-                                <ul>
-                                    <li class="text-muted">
-                                        📌 Ideal para:
-                                        Estudiantes y personal de salud que desean aprender técnicas prácticas de sutura
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📅 Fecha:
-                                        Sábado 18 de abril
-                                    </li>
-
-                                    <li class="text-muted">
-                                        👨‍⚕️ Instructor:
-                                        Médico especialista en procedimientos quirúrgicos
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📍 Ubicación:
-                                        Urb. Santa Rosa F'30
-                                        A media cuadra de Clínica Bahía – Nuevo Chimbote
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📚 Modalidad:
-                                        Teórico – práctico
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🪡 Incluye:
-                                        Tipos de sutura, manejo de heridas, técnica correcta, práctica intensiva y
-                                        certificado
-                                    </li>
-                                </ul>
-
-                                <hr>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    Costo S/39 | 18 Abril
-                                </span>
-                            </div>
-
-                            <button class="btn btn-curso disabled text-white w-100">
-                                No disponible
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- seminario -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/seminario.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA GRATIS -->
-                            <span style="
-                                background:#00c853;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                z-index:2;
-                                font-weight:bold;">
-                                🎁 GRATIS
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-user-doctor"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Seminario GRATUITO en Emergencias</h5>
-
-                                <hr>
-
-                                <ul>
-                                    <li class="text-muted">
-                                        📌 Ideal para:
-                                        Público en general, estudiantes y personal de salud
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📅 Fecha:
-                                        Jueves 16 de abril
-                                    </li>
-
-                                    <li class="text-muted">
-                                        👨‍⚕️ Ponente:
-                                        Profesional experto en atención de emergencias
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📍 Ubicación:
-                                        Urb. Santa Rosa F'30
-                                        A media cuadra de Clínica Bahía – Nuevo Chimbote
-                                    </li>
-
-                                    <li class="text-muted">
-                                        📚 Modalidad:
-                                        Teórico – práctico
-                                    </li>
-
-                                    <li class="text-muted">
-                                        🚨 Incluye:
-                                        Atención inicial, RCP, manejo de emergencias comunes y certificado de
-                                        participación
-                                    </li>
-                                </ul>
-
-                                <hr>
-
-                                <!-- COSTO GRATIS -->
-                                <span class="badge-curso mb-3 d-inline-block"
-                                    style="background:#e8fff1; color:#0f8c4c;">
-                                    GRATIS | 16 Abril
-                                </span>
-
-
-
-                            </div>
-
-                            <button class="btn btn-curso disabled text-white w-100">
-                                Finalizado
-                            </button>
-
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- RCP ACTIVO -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100"
-                        onclick="abrirFormulario('Primeros Auxilios y RCP Básico')"
-                        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
-
-                        <div style="position: relative;">
-                            <img src="img/primeros_auxilios.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <span style="
-                                background:#19B5C8;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                🚑 ACTIVO
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-                            <div>
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-heart-pulse"></i>
-                                </div>
-
-                                <h5 class="fw-bold">Primeros Auxilios y RCP Básico</h5>
-                                <hr>
-                                <ul>
-                                    <li class="text-muted">✅ Primeros auxilios y atención de emergencias</li>
-                                    <li class="text-muted">❤️ Reanimación cardiopulmonar (RCP)</li>
-                                    <li class="text-muted">🔥 Atención de quemaduras</li>
-                                    <li class="text-muted">🩸 Control de hemorragias</li>
-                                    <li class="text-muted">☠️ Manejo de intoxicaciones</li>
-                                    <li class="text-muted">🐍 Atención de mordeduras</li>
-                                </ul>
-
-                                <hr>
-
-                                <p class="text-muted mb-1"><strong>📅 Fecha:</strong> Viernes 20 de noviembre</p>
-                                <p class="text-muted mb-1"><strong>⏰ Horario:</strong> 5:00 p.m. – 8:00 p.m.</p>
-                                <p class="text-muted mb-2"><strong>📍 Modalidad:</strong> 100% presencial – Chimbote</p>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    Inversión: S/29
-                                </span>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    🎓 Certificación + QR
-                                </p>
-
-                                <p style="color:#198754; font-size:13px; font-weight:bold;">
-                                    📲 Reserva: WhatsApp 982 153 926
-                                </p>
-                            </div>
-
-                            <button class="btn btn-curso text-white w-100">
-                                🚑 Inscribirme ahora
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- ECOGRAFIA (CORREGIDO) -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso disabled-card w-100">
-
-                        <div style="position: relative;">
-                            <img src="https://images.unsplash.com/photo-1588776814546-ec7e32c1a7c5"
-                                class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
                         </div>
 
                         <div class="card-body">
@@ -2050,128 +756,217 @@ include 'template/header.php';
                                     <i class="fa-solid fa-wave-square"></i>
                                 </div>
 
-                                <h5 class="fw-bold">Ecografías</h5>
+                                <h5 class="fw-bold">
+                                    Ecografía Gineco-Obstétrica Básica
+                                </h5>
 
                                 <p class="text-muted">
-                                    Uso clínico e interpretación.
+                                    Curso intensivo 100% presencial, dirigido por el Dr. Ronald Huerta,
+                                    médico especialista en Radiología.
                                 </p>
-
-                                <span class="badge-curso mb-3 d-inline-block">
-                                    Próximamente
-                                </span>
-                            </div>
-
-                            <button class="btn btn-curso text-white w-100">
-                                En creación
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
-
-                <!-- SIGNOS VITALES FINALIZADO -->
-                <div class="col-md-4 d-flex" data-aos="fade-up">
-                    <div class="card card-curso w-100 disabled-card">
-
-                        <div style="position: relative;">
-                            <img src="img/signos.png" class="card-img-top">
-                            <div class="card-img-overlay-custom"></div>
-
-                            <!-- ETIQUETA FINALIZADO -->
-                            <span style="
-                                background:#dc3545;
-                                color:white;
-                                padding:6px 12px;
-                                border-radius:20px;
-                                font-size:12px;
-                                position:absolute;
-                                top:10px;
-                                left:10px;
-                                font-weight:bold;">
-                                🩺 FINALIZADO
-                            </span>
-                        </div>
-
-                        <div class="card-body">
-
-                            <div>
-
-                                <div class="icono-curso mb-2">
-                                    <i class="fa-solid fa-heart-pulse"></i>
-                                </div>
-
-                                <h5 class="fw-bold">
-                                    Curso Taller de Signos Vitales
-                                </h5>
 
                                 <hr>
 
                                 <ul style="text-align:left;">
-
                                     <li class="text-muted">
-                                        ✅ Toma de presión arterial
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Frecuencia cardiaca y respiratoria
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Saturación de oxígeno y temperatura
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Interpretación básica de signos vitales
-                                    </li>
-
-                                    <li class="text-muted">
-                                        ✅ Práctica guiada
+                                        ✅ Dirigido a preinternos e internos de Medicina, médicos generales y especialistas en Cirugía General
                                     </li>
                                     <li class="text-muted">
-                                        ✅ Materiales incluidos
+                                        ✅ Teoría: martes de 5:00 p.m. a 8:00 p.m.
                                     </li>
                                     <li class="text-muted">
-                                        ✅ Certificado incluido
+                                        ✅ Prácticas: jueves (turnos: 10:00 a.m. – 1:00 p.m. o 4:00 p.m. – 7:00 p.m.)
                                     </li>
-
+                                    <li class="text-muted">
+                                        ✅ Grupos: máximo 4 participantes por horario
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Cada participante maneja su propio ecógrafo durante las prácticas y talleres
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Certificado físico y digital validado por QR
+                                    </li>
                                 </ul>
 
                                 <hr>
 
                                 <p class="text-muted mb-1">
-                                    <strong>📅 Inicio:</strong> Sábado 05 de septiembre del 2026
+                                    <strong>📅 Inicio:</strong> sábado 09 de enero de 2027 (11:00 a.m. – 1:00 p.m.)
                                 </p>
 
                                 <p class="text-muted mb-1">
-                                    <strong>⏰ Horario:</strong> 5:00 pm – 8:00 pm
+                                    <strong>📆 Duración:</strong> 7 semanas
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📍 Lugar:</strong> Urb. Santa Rosa F'30 – Nuevo Chimbote
                                 </p>
 
                                 <p class="text-muted mb-2">
-                                    <strong>📍 Modalidad:</strong> Presencial
+                                    <strong>📍 Modalidad:</strong> 100% presencial
                                 </p>
 
-                                <span class="badge-curso mb-3 d-inline-block" style="font-size:14px;">
-                                    S/29
-                                </span>
+                                <div style="
+                                        background:#e8fff1;
+                                        border-left:4px solid #00c853;
+                                        padding:12px;
+                                        border-radius:10px;
+                                        margin-bottom:15px;
+                                        text-align:center;">
 
-                                <p style="color:#dc3545; font-size:13px; font-weight:bold;">
-                                    ⚠️ Curso finalizado
+                                    <div style="
+                                        color:#0d6efd;
+                                        font-size:30px;
+                                        font-weight:800;
+                                        line-height:1.2;">
+                                        S/900
+                                    </div>
+
+                                    <div style="
+                                            color:#198754;
+                                            font-size:13px;
+                                            font-weight:bold;">
+                                        Pago al contado · En 2 cuotas: S/500 + S/450 (total S/950)
+                                    </div>
+                                </div>
+
+                                <p style="color:#198754; font-size:13px; font-weight:bold; text-align:center;">
+                                    📲 Informes: WhatsApp 982 153 926
                                 </p>
 
+                                <p style="color:#dc3545; font-size:13px; font-weight:bold; text-align:center;">
+                                    ⚠️ Vacantes limitadas: 12 participantes
+                                </p>
                             </div>
 
-                            <button class="btn btn-curso disabled text-white w-100" disabled>
-                                🩺 Finalizado
+                            <button class="btn btn-curso text-white w-100">
+                                🩺 Inscribirme ahora
                             </button>
-
                         </div>
 
                     </div>
                 </div>
 
+                <!-- ECOGRAFÍA ABDOMINAL BÁSICA -->
+                <div class="col-md-4 d-flex" data-aos="fade-up">
+                    <div class="card card-curso w-100"
+                        onclick="abrirFormulario('Ecografía Abdominal Básica')"
+                        style="cursor:pointer; border:2px solid #19B5C8; box-shadow:0 15px 40px rgba(25,181,200,.20);">
 
+                        <div style="position: relative;">
+                            <img src="img/ecografia_abdominal.jpg" class="card-img-top" alt="Curso de Ecografía Abdominal Básica">
+                            <div class="card-img-overlay-custom"></div>
 
+                            <span style="
+                                        background:#19B5C8;
+                                        color:white;
+                                        padding:6px 12px;
+                                        border-radius:20px;
+                                        font-size:12px;
+                                        position:absolute;
+                                        top:10px;
+                                        left:10px;
+                                        font-weight:bold;">
+                                🩺 ACTIVO
+                            </span>
+                        </div>
 
+                        <div class="card-body">
+                            <div>
+                                <div class="icono-curso mb-2">
+                                    <i class="fa-solid fa-wave-square"></i>
+                                </div>
+
+                                <h5 class="fw-bold">
+                                    Ecografía Abdominal Básica
+                                </h5>
+
+                                <p class="text-muted">
+                                    Curso intensivo 100% presencial, con taller de ecógrafo personal,
+                                    dirigido por el Dr. Ronald Huerta, especialista en Radiología.
+                                </p>
+
+                                <hr>
+
+                                <ul style="text-align:left;">
+                                    <li class="text-muted">
+                                        ✅ Dirigido a preinternos e internos de Medicina, médicos generales y especialistas en Cirugía General
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Teoría: lunes
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Prácticas: miércoles y viernes (turnos: 11:00 a.m. – 1:00 p.m. / 4:00 p.m. – 6:00 p.m. / 6:00 p.m. – 8:00 p.m.)
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Grupos: máximo 4 participantes por horario
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Cada participante maneja su propio ecógrafo durante las prácticas, talleres y campañas ecográficas
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Certificado físico y digital validado por QR
+                                    </li>
+                                </ul>
+
+                                <hr>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📅 Inicio:</strong> sábado 09 de enero de 2027 (9:00 a.m. – 11:00 a.m.)
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📆 Duración:</strong> 7 semanas
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📍 Lugar:</strong> Urb. Santa Rosa F'30 – Nuevo Chimbote
+                                </p>
+
+                                <p class="text-muted mb-2">
+                                    <strong>📍 Modalidad:</strong> 100% presencial
+                                </p>
+
+                                <div style="
+                                        background:#e8fff1;
+                                        border-left:4px solid #00c853;
+                                        padding:12px;
+                                        border-radius:10px;
+                                        margin-bottom:15px;
+                                        text-align:center;">
+
+                                    <div style="
+                                        color:#0d6efd;
+                                        font-size:30px;
+                                        font-weight:800;
+                                        line-height:1.2;">
+                                        S/1,200
+                                    </div>
+
+                                    <div style="
+                                            color:#198754;
+                                            font-size:13px;
+                                            font-weight:bold;">
+                                        Pago al contado · En 2 cuotas: S/700 + S/700 (total S/1,400)
+                                    </div>
+                                </div>
+
+                                <p style="color:#198754; font-size:13px; font-weight:bold; text-align:center;">
+                                    📲 Informes: WhatsApp 982 153 926
+                                </p>
+
+                                <p style="color:#dc3545; font-size:13px; font-weight:bold; text-align:center;">
+                                    ⚠️ Vacantes limitadas: 12 participantes
+                                </p>
+                            </div>
+
+                            <button class="btn btn-curso text-white w-100">
+                                🩺 Inscribirme ahora
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
 
             </div>
 
@@ -2329,20 +1124,10 @@ include 'template/header.php';
                             <select class="form-control" id="cursoSelect" name="curso">
 
                                 <optgroup label="🟢 Cursos Disponibles">
-                                    <option>Primeros Auxilios y RCP Básico</option>
-                                    <option>Curso Taller Especializado 3 Meses</option>
-                                    <option>Preparación de Medicina (16 semanas)</option>
-                                    <option>Inyectoterapia Básica</option>
-                                    <option>Curso Taller de Heridas y Suturas</option>
-                                    <option>Ecografía Abdominal Básica y Gineco - Obstétrica</option>
-                                </optgroup>
-
-                                <optgroup label="🟡 Próximamente">
-                                    <option disabled>Curso Taller de Signos Vitales</option>
-                                    <option disabled>Lectura Radiológica Pulmonar: De lo Normal a lo Patológico</option>
-                                    <option disabled>Seminario Gratuito en Emergencias</option>
-                                    <option disabled>Ecografías Generales</option>
-                                    <option disabled>Lectura de Rayos X</option>
+                                    <option>Morfofuncional / Anatomía I</option>
+                                    <option>Preparatoria para Medicina</option>
+                                    <option>Ecografía Gineco-Obstétrica Básica</option>
+                                    <option>Ecografía Abdominal Básica</option>
                                 </optgroup>
 
                             </select>
