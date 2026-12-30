@@ -940,14 +940,14 @@ include 'template/header.php';
                                         font-size:30px;
                                         font-weight:800;
                                         line-height:1.2;">
-                                        S/1,200
+                                        S/900
                                     </div>
 
                                     <div style="
                                             color:#198754;
                                             font-size:13px;
                                             font-weight:bold;">
-                                        Pago al contado · En 2 cuotas: S/700 + S/700 (total S/1,400)
+                                        Pago al contado · En 2 cuotas: S/500 + S/450 (total S/950)
                                     </div>
                                 </div>
 
