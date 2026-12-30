@@ -17,7 +17,7 @@ Si cambian precios, horarios o fechas en la web, actualizar ese archivo.
 ## Requisitos
 
 - Python 3.11 o superior.
-- Acceso SSH al servidor de capacitación para leer el token del puente.
+- Token `BAHIA_BRIDGE_TOKEN` configurado en el `.env` local.
 - Credencial DeepSeek configurada en esta laptop.
 
 ## Uso

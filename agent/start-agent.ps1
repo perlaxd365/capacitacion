@@ -35,13 +35,15 @@ if (-not $env:DEEPSEEK_API_KEY) {
 }
 
 if (-not $env:BAHIA_BRIDGE_TOKEN) {
-    $remoteToken = & ssh -T -o BatchMode=yes -o ConnectTimeout=15 ydxkwduc5g85@132.148.181.41 'cd ~/public_html/capacitacion.clinicabahia.pe && sed -n "s/^AI_AGENT_TOKEN=//p" .env' 2>$null
+    $envFile = Join-Path $agentRoot ".env"
 
-    if ($LASTEXITCODE -ne 0) {
-        throw "No se pudo leer AI_AGENT_TOKEN de produccion."
+    if (Test-Path $envFile) {
+        $tokenLine = Get-Content -LiteralPath $envFile | Where-Object { $_ -match '^BAHIA_BRIDGE_TOKEN=' } | Select-Object -First 1
+
+        if ($tokenLine) {
+            $env:BAHIA_BRIDGE_TOKEN = ($tokenLine -replace '^BAHIA_BRIDGE_TOKEN=', '').Trim().Trim('"').Trim("'")
+        }
     }
-
-    $env:BAHIA_BRIDGE_TOKEN = ($remoteToken -join "").Trim().Trim('"').Trim("'")
 }
 
 if ([string]::IsNullOrWhiteSpace($env:DEEPSEEK_API_KEY)) {
