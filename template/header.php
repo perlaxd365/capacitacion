@@ -2,16 +2,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Cursos de Anatomía I, Preparatoria para Medicina, Ecografía Abdominal y Ecografía Gineco-Obstétrica en Chimbote y Nuevo Chimbote. Aprende con profesionales. Cupos limitados.">
+        content="Cursos de Anatomía I, Preparatoria para Medicina, Ecografía Abdominal, Ecografía Gineco-Obstétrica y Taller Especializado en Salud en Chimbote y Nuevo Chimbote. Aprende con profesionales. Cupos limitados.">
 
     <meta name="keywords"
-        content="curso anatomía Chimbote, preparatoria medicina Chimbote, ecografía abdominal Nuevo Chimbote, ecografía gineco-obstétrica, capacitaciones médicas">
+        content="curso anatomía Chimbote, preparatoria medicina Chimbote, ecografía abdominal Nuevo Chimbote, ecografía gineco-obstétrica, taller especializado en salud Chimbote, capacitaciones médicas">
 
     <meta name="author" content="Capacitaciones Médicas Bahía">
 
 
     <meta property="og:title"
-        content="Cursos de Anatomía I, Preparatoria para Medicina y Ecografías en Chimbote y Nuevo Chimbote. Cupos limitados.">
+        content="Cursos de Anatomía I, Preparatoria para Medicina, Ecografías y Taller Especializado en Salud en Chimbote y Nuevo Chimbote. Cupos limitados.">
     <meta property="og:description" content=" Curso práctico en Chimbote. Cupos limitados.">
     <meta property="og:image" content="https://capacitacion.clinica-bahia.com/img/logo.png">
     <meta property="og:url" content="https://capacitacion.clinica-bahia.com/">

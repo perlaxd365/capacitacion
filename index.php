@@ -455,6 +455,10 @@ include 'template/header.php';
                         <div class="coverflow-track">
 
                             <div class="coverflow-slide">
+                                <img src="img/3meses.png" alt="Curso Taller Especializado en Salud">
+                            </div>
+
+                            <div class="coverflow-slide">
                                 <img src="img/morfofuncional.jpeg" alt="Curso Morfofuncional / Anatomía I">
                             </div>
 
@@ -968,6 +972,131 @@ include 'template/header.php';
                     </div>
                 </div>
 
+                <!-- CURSO TALLER ESPECIALIZADO EN SALUD -->
+                <div class="col-md-4 d-flex" data-aos="fade-up">
+                    <div class="card card-curso w-100"
+                        onclick="abrirFormulario('Curso Taller Especializado en Salud')"
+                        style="cursor:pointer; border:2px solid #f4b400; box-shadow:0 15px 40px rgba(244,180,0,.25);">
+
+                        <div style="position: relative;">
+                            <img src="img/3meses.png" class="card-img-top" alt="Curso Taller Especializado en Salud">
+                            <div class="card-img-overlay-custom"></div>
+
+                            <span style="
+                                        background:linear-gradient(135deg,#f4b400,#ff6f00);
+                                        color:white;
+                                        padding:6px 12px;
+                                        border-radius:20px;
+                                        font-size:12px;
+                                        position:absolute;
+                                        top:10px;
+                                        left:10px;
+                                        font-weight:bold;">
+                                ⭐ PROGRAMA PREMIUM
+                            </span>
+                        </div>
+
+                        <div class="card-body">
+                            <div>
+                                <div class="icono-curso mb-2">
+                                    <i class="fa-solid fa-user-doctor"></i>
+                                </div>
+
+                                <h5 class="fw-bold">
+                                    Curso Taller Especializado en Salud
+                                </h5>
+
+                                <p class="text-muted">
+                                    Formación intensiva orientada al desarrollo de competencias clínicas reales,
+                                    diseñada para estudiantes y profesionales que desean destacar en el sector salud.
+                                </p>
+
+                                <hr>
+
+                                <ul style="text-align:left;">
+                                    <li class="text-muted">
+                                        ✅ Inyectoterapia Básica y Avanzada
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Primeros Auxilios y Atención de Emergencias
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ RCP Básico y Soporte Inicial
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Heridas y Suturas
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ 100% práctico con entrenamiento supervisado
+                                    </li>
+                                    <li class="text-muted">
+                                        ✅ Certificado + materiales incluidos
+                                    </li>
+                                </ul>
+
+                                <hr>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📆 Duración:</strong> 3 meses
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📅 Días:</strong> Lunes, miércoles o viernes (tú eliges)
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>⏰ Horario:</strong> 4:00 p.m. – 7:00 p.m.
+                                </p>
+
+                                <p class="text-muted mb-1">
+                                    <strong>📍 Lugar:</strong> Urb. Santa Rosa F'30 – Nuevo Chimbote
+                                </p>
+
+                                <p class="text-muted mb-2">
+                                    <strong>📍 Modalidad:</strong> Presencial
+                                </p>
+
+                                <div style="
+                                        background:#e8fff1;
+                                        border-left:4px solid #00c853;
+                                        padding:12px;
+                                        border-radius:10px;
+                                        margin-bottom:15px;
+                                        text-align:center;">
+
+                                    <div style="
+                                        color:#0d6efd;
+                                        font-size:30px;
+                                        font-weight:800;
+                                        line-height:1.2;">
+                                        S/120
+                                    </div>
+
+                                    <div style="
+                                            color:#198754;
+                                            font-size:13px;
+                                            font-weight:bold;">
+                                        Mensual · Inversión total: S/300
+                                    </div>
+                                </div>
+
+                                <p style="color:#198754; font-size:13px; font-weight:bold; text-align:center;">
+                                    📲 Informes: WhatsApp 982 153 926
+                                </p>
+
+                                <p style="color:#dc3545; font-size:13px; font-weight:bold; text-align:center;">
+                                    ⚠️ Vacantes limitadas
+                                </p>
+                            </div>
+
+                            <button class="btn btn-curso text-white w-100">
+                                ⭐ Reservar mi vacante
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
             </div>
 
         </div>
@@ -1124,6 +1253,7 @@ include 'template/header.php';
                             <select class="form-control" id="cursoSelect" name="curso">
 
                                 <optgroup label="🟢 Cursos Disponibles">
+                                    <option>Curso Taller Especializado en Salud</option>
                                     <option>Morfofuncional / Anatomía I</option>
                                     <option>Preparatoria para Medicina</option>
                                     <option>Ecografía Gineco-Obstétrica Básica</option>

@@ -131,6 +131,39 @@ final class CourseCatalog
                 'availability_note' => 'La página indica 12 vacantes; no se puede confirmar disponibilidad exacta desde el chat.',
                 'enrollment_url' => self::ENROLLMENT_URL,
             ],
+            [
+                'slug' => 'taller-especializado-en-salud',
+                'name' => 'Curso Taller Especializado en Salud',
+                'status' => 'active',
+                'summary' => 'Formación intensiva orientada al desarrollo de competencias clínicas reales, diseñada para estudiantes y profesionales que desean destacar en el sector salud.',
+                'teacher' => null,
+                'audience' => [
+                    'Estudiantes y profesionales del sector salud',
+                ],
+                'topics' => [
+                    'Inyectoterapia Básica y Avanzada',
+                    'Primeros Auxilios y Atención de Emergencias',
+                    'RCP Básico y Soporte Inicial',
+                    'Heridas y Suturas',
+                    '100% práctico con entrenamiento supervisado',
+                ],
+                'modality' => 'Presencial',
+                'schedule' => [
+                    'Lunes, miércoles o viernes (tú eliges)',
+                    'Horario: 4:00 p.m. a 7:00 p.m.',
+                ],
+                'duration' => '3 meses',
+                'start' => null,
+                'location' => 'Urb. Santa Rosa F-30, Nuevo Chimbote',
+                'price' => 'S/ 120 mensual · Inversión total: S/ 300',
+                'payment' => 'Mensualidad: S/ 120. Pago total: S/ 300.',
+                'includes' => [
+                    'Certificado incluido',
+                    'Materiales incluidos',
+                ],
+                'availability_note' => 'La página indica cupos limitados; no se puede confirmar disponibilidad exacta desde el chat.',
+                'enrollment_url' => self::ENROLLMENT_URL,
+            ],
         ];
     }
 
